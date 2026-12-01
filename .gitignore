@@ -1,0 +1,47 @@
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Credenciais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Cache
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs e temporários
+*.log
+*.tmp
+*.bak
+
+# Dados
+*.csv
+*.xlsx
+*.xls
+*.xlsb
+*.parquet
+*.pkl
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
